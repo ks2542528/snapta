@@ -1,0 +1,72 @@
+
+
+nav{
+background-color:cyan;
+border-radius:15px;
+overflow:hidden;
+position:sticky;
+top:0px;
+width:1500px;
+height:50px;
+}
+
+nav a{
+float:right;
+display:flex;
+color:black;
+text-align:center;
+padding:14px 20px;
+text-decoration:none;
+}
+
+nav a:hover{
+background-color:white;
+color:black;
+}
+
+nav:active {
+opacity:0.5;
+cursor:"not-allowed";
+}
+
+body{
+min-height: 100vh;
+background:url(phar.jpg);
+background-size:cover;
+background-repeat:no-repeat;
+position:center;
+top:0px;
+left:0px;
+width:1080px;
+}
+
+h1{
+position:absolute;
+top:-25px;
+float:left;
+display:flex;
+color:black;
+text-align:center;
+padding:14px 20px;
+text-decoration:none;
+
+}
+
+h2{
+    position: absolute;
+    top: 455px;
+    left: 510px;
+    font-size: 30px;
+    color:white;
+}
+
+.bt{
+    position: absolute;
+    top: 530px;
+    left: 600px;
+    border-radius: 20px;
+    height: 30px;;
+    width: 130px;
+    background-color: blue;
+    color:white;
+}

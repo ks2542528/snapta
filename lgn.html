@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+
+
+ <script>
+
+function check(){
+name=document.frm.name.value;
+pass=document.frm.pass.value;
+
+if(name=="")
+{
+        alert("please enter username");
+        document.frm.name.focus();
+        return false;
+}
+else
+{
+        var numericExpression = /^[a-zA-Z ]+$/;
+
+                if(!document.frm.name.value.match(numericExpression))
+                {
+                        alert("Name should be alphabets only");
+                        document.frm.name.focus();
+                        return false;
+                }
+}
+
+if(pass=="")
+{
+        alert("please enter password");
+        document.frm.pass.focus();
+        return false;
+}
+
+}
+
+</script>
+
+
+    <title>User Login</title>
+	<h1>SNAPTA PHARMACY WELCOMES YOU</h1>
+</head>
+
+<style>
+
+body {
+  font-family: "Montserrat", sans-serif;
+  background: linear-gradient(
+      to left,
+      rgba(2, 82, 89, 0.9),
+      rgba(255, 255, 255, 0)
+    ),
+    url("phar.jpg");
+
+  width:1080px;
+  height:650px;
+
+ 
+}
+
+h2{
+position:absolute;
+top:100px;
+left:100px;
+color:black;
+font-size:30px;
+}
+
+h3{
+font-size:20px;
+color:black;
+}
+
+
+
+
+h1{
+position:absolute;
+top:0px;
+left:450px;
+font-size:40px;
+color:black;
+}
+
+h2{
+position:absolute;
+top:100px;
+left:100px;
+color:black;
+font-size:30px;
+}
+
+form{
+display:flex;
+justify-content:center;
+background-color:silver;
+position:absolute;
+top:120px;
+left:650px;
+border:2px solid white;
+border-radius:20px;
+width:300px;
+height:50%;
+}
+
+
+
+.social-icons{
+    margin: 20px 0;
+    color:black;
+}
+
+.social-icons a{
+    border: 1px solid #ccc;
+    border-radius: 20%;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 3px;
+    width: 40px;
+    height: 40px;
+    color:black;
+ 
+}
+
+span{
+color:black;
+}
+
+input{
+background:none;
+border:1px solid white;
+border-radius:15px;
+}
+
+
+.bt{
+background-color:grey;
+border:1px solid white;
+border-radius:15px;
+height:20px;
+width:100px;
+color:black;
+}
+
+.nm{
+background:none;
+border:1px solid white;
+border-radius:15px;
+height:25px;
+width:150px;
+font-color:black;
+}
+
+
+.ps{
+background:none;
+font-color:black;
+border:1px solid white;
+border-radius:15px;
+height:20px;
+width:150px;
+}
+
+input[placeholder=password]{
+color:black;
+}
+
+
+input[placeholder=username]{
+color:black;
+}
+
+
+</style>
+
+<body>
+
+	
+
+    <div class="container" id="container">
+      
+
+            <form method="post" name="frm" action="th.html">
+		<center><h3>Sign In</h3><hr color=white>
+              
+                <div class="social-icons">
+                    <a href="#" class="icon"><i class="fa-brands fa-google-plus-g"></i></a>
+                    <a href="#" class="icon"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="icon"><i class="fa-brands fa-github"></i></a>
+                    <a href="#" class="icon"><i class="fa-brands fa-linkedin-in"></i></a>
+                </div>
+                <span>or use your email password</span><br><br>
+                <input type="text" name="name" class="nm" placeholder="username"><br><br>
+                <input type="password" name="pass" class="ps" placeholder="Password"  ><br><br><br>
+
+                <input type="submit" value="Login" class="bt" onclick="return check();">
+
+
+            </form>
+        
+    
+    </div>
+
+</body>
+</html>

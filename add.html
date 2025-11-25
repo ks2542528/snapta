@@ -1,0 +1,275 @@
+<html>
+<head>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<script>
+
+function check(){
+name=document.frm.mname.value;
+bn=document.frm.bno.value;
+pu=document.frm.pur.value;
+pr=document.frm.pri.value;
+st=document.frm.stock.value;
+
+
+if(name=="")
+{
+        alert("please enter Medicine name");
+        document.frm.mname.focus();
+        return false;
+}
+else
+{
+        var numericExpression = /^[a-zA-Z0-9 ]+$/;
+
+                if(!document.frm.mname.value.match(numericExpression))
+                {
+                        alert("Name should be alphabets only");
+                        document.frm.mname.focus();
+                        return false;
+                }
+}
+
+
+if(bn=="")
+{
+        alert("please enter Batch No");
+        document.frm.bno.focus();
+        return false;
+}
+else
+{
+        var numericExpression = /^[0-9]+$/;
+
+                if(!document.frm.bno.value.match(numericExpression))
+                {
+                        alert("Batch No should be in digits only");
+                        document.frm.bno.focus();
+                        return false;
+                }
+}
+
+if(pu=="")
+{
+        alert("please enter Purpose");
+        document.frm.pur.focus();
+        return false;
+}
+else
+{
+        var numericExpression = /^[a-zA-Z]+$/;
+
+                if(!document.frm.pur.value.match(numericExpression))
+                {
+                        alert("Purpose should be filled with alphabets only");
+                        document.frm.pur.focus();
+                        return false;
+                }
+}
+
+if(pr=="")
+{
+        alert("please enter Price");
+        document.frm.pri.focus();
+        return false;
+}
+else
+{
+        var numericExpression = /^[0-9]+$/;
+
+                if(!document.frm.pri.value.match(numericExpression))
+                {
+                        alert("Price should be filled with alphabets only");
+                        document.frm.pri.focus();
+                        return false;
+                }
+}
+
+if(st=="")
+{
+        alert("please enter Stock");
+        document.frm.stock.focus();
+        return false;
+}
+else
+{
+        var numericExpression = /^[0-9]+$/;
+
+                if(!document.frm.stock.value.match(numericExpression))
+                {
+                        alert("Stock should be filled with numbers only");
+                        document.frm.stock.focus();
+                        return false;
+                }
+}
+
+
+}
+
+</script>
+
+
+</head>
+<style>
+body {
+  font-family: "Montserrat", sans-serif;
+  background: linear-gradient(
+      to right,
+      rgba(80, 90, 100, 0.9),
+      rgba(25, 25, 25, 0)
+    ),
+    url("phar.jpg");
+
+  width:1080px;
+  height:650px;
+
+ 
+}
+h1{
+position:absolute;
+top:0px;
+left:600px;
+font-size:40px;
+background:none;
+color:white;
+}
+
+form{
+background-color:silver;
+display:flex;
+border:2px solid white;
+border-radius:25px;
+justify-content:center;
+position:absolute;
+width:50%;
+height:80%;
+top:100px;
+left:400px;
+color:black;
+}
+
+.ip{
+position:absolute;
+top:80px;
+font-size:25px;
+background:none;
+border-radius:15px;
+
+}
+
+label{
+position:absolute;
+left:-210px;
+font-size:25px;
+background:none;
+color:black;
+}
+
+input{
+border:3px solid white;
+border-radius:20px;
+background:none;
+}
+
+
+.an{
+
+padding:10px 20px;
+text-decoration:none;
+font-size:18px;
+color:cyan;
+display:block;
+}
+
+
+
+
+.sb{
+position:absolute;
+top:645px;
+left:560px;
+width:120px;
+height:40px;
+font-size:20px;
+border:2px solid white;
+border-radius:20px;
+background-color:grey;
+color:black;
+cursor:pointer;
+}
+
+
+input[type=text]{
+position:absolute;
+left:50px;
+width:250px;
+border:3px solid white;
+border-radius:7px;
+color:black;
+
+}
+
+input[type=number]{
+position:absolute;
+left:50px;
+width:250px;
+border:3px solid white;
+border-radius:7px;
+color:black;
+}
+
+
+input[type=date]{
+position:absolute;
+left:50px;
+width:250px;
+border:3px solid white;
+border-radius:7px;
+color:black;
+}
+
+.bt{
+width:180px;
+height:40px;
+color:black;
+font-size:20px;
+background-color:grey;
+}
+
+
+
+</style>
+    <body>
+<?php
+
+	$n=$_POST['name'];
+	$p=$_POST['pass'];
+?>
+
+<h1>SNAPTA PHARMACY</h1>
+<center>
+
+
+
+<form name="frm" method="post" action="addm.php">
+<br><BR><BR><BR><BR><BR><BR><br><br>
+<br><br><br><br>
+<div class="ip">
+<label for="name" > Medicine Name:</label> <input type="text" name="mname" required > <BR> <br>
+<label for="bno" > Batch Number:</label> <input type="text" name="bno" required > <br><br>
+<label for="mfd" > Manufactured Date: </label> <input type="date" name="mfd" required > <br> <Br>
+<label for="exp" > Expiry Date: </label> <input type="date" name="exp" required > <Br> <br>
+<label for="pur" > Purpose: </label> <input type="text" name="pur" required > <br><br>
+<label for="pri" > Price: </label> <input type="text" name="pri" required > <br><br>
+<label for="stock" > Stock: </label> <input type="text" name="stock" required > <br><br><BR><BR>
+
+&nbsp &nbsp &nbsp <input type="submit" value="Add Medicine" onclick="return check();" class="bt">
+</div>
+</form>
+<BR><BR><BR><BR>
+<a href="reg.php">
+<input type="button" class="sb" value="Back"> 
+</a> <BR><BR>
+</center>
+</body>
+</html>
